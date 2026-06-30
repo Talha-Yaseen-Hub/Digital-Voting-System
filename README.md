@@ -310,7 +310,7 @@ The Digital Voting System follows a sequential workflow where both administrator
       +---------------------+---------------------+
       |                                           |
       ▼                                           ▼
-
+```
 +----------------------+               +----------------------+
 |    Administrator     |               |       Voter         |
 +----------+-----------+               +----------+----------+
@@ -331,8 +331,8 @@ The Digital Voting System follows a sequential workflow where both administrator
           |                    |                   |
           ▼                    ▼                   ▼
  Candidate_info.txt      voter_info.txt      Count Files
----
-
+ 
+```
 # 📂 Complete Project Structure
 ```
 Digital-Voting-System/
