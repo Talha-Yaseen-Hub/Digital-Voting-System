@@ -1453,11 +1453,15 @@ If you have ideas for improvements:
 
 ---
 
-# 📜 License
+## 📜 MIT License
 
-This project is intended for **educational purposes only**.
+<div align="center">
 
-You are free to study, modify, and use the code for learning. If you reuse substantial parts of the project, please provide appropriate credit.
+<img src="https://img.shields.io/badge/License-MIT-FFD700?style=for-the-badge&labelColor=1E3C72" />
+
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for full details.
+
+</div>
 
 ---
 
